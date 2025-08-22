@@ -1,0 +1,27 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyd
+*.pyo
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+
+# ---- Virtual environment ----
+venv/
+env/
+.venv/
+
+# ---- PyCharm ----
+.idea/
+*.iml
+*.iws
+.idea/*
+
+# ---- OS-specific ----
+.DS_Store          # macOS
+Thumbs.db          # Windows
